@@ -55,10 +55,9 @@ The dataset here is the exact version used for the analysis in the thesis. A con
 
 **R 4.5.0** / RStudio
 
-- Data handling: `dplyr`, `tidyr`, `reshape2`
+- Data handling: `dplyr`, `tidyr`, `reshape2`, `readxl`
 - Visualisation: `ggplot2`, `plotly`, `lattice`, `gridExtra`, `grid`, `ggtext`, `ggsignif`, `RColorBrewer`, `viridis`
 - Statistics: `rstatix`, `dabestr`
-- `nmbu`: an NMBU course package
 
 ## How to run
 
