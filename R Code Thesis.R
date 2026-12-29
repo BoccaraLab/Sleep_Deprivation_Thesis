@@ -1,5 +1,4 @@
 #NEEDED PACKAGES
-library(nmbu)
 library(dplyr)
 library(tidyr)
 library(ggplot2)
