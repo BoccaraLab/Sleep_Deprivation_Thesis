@@ -397,7 +397,7 @@ pharma_summary$percentage <- round(pharma_summary$Count / sum(pharma_summary$Cou
 
 #colour palette to extend to 12
 set1_12 <- colorRampPalette(brewer.pal(9, "Set1"))(12)  # extend Set1 to 12
-subs <- levels(factor(percentage_pharma$Subtype))  # percentage_pharma is your df for the line graph
+subs <- levels(factor(filtered_pharma$Subtype))  # percentage_pharma is your df for the line graph
 cols_pharma <- setNames(colorRampPalette(brewer.pal(9, "Set1"))(length(subs)), subs)
 
 
